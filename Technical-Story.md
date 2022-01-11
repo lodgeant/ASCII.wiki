@@ -1,15 +1,14 @@
 ### Agile Statement
-Need the ability for users to be able to see the size of folders alongside existing details in Windows Explorer.
+Need the ability for users to be able to generate a list of ASCII codes along with their corresponding character and binary details.
 
 ### Current State
-Current Windows Explorer provides most details relating to files and folders except the size of the folder.
-
+There is currently no app that provides the ability to generate a list of ASCII codes, along with their corresponding character and binary details.
 
 ### Requirement
-Provide a user viewer which provides the same functionality as Windows Explorer except that folder size is also populated where appropriate.
+Provide a user the ability to generate a list of ASCII codes along with their corresponding character and binary details.
 
 ### Business Benefit
-Users will be able to see the size of relevant folders. This will allow users to determine actions based on the size of these folders.
+Users will be able to generate and view the list of ASCII codes along with their corresponding character and binary details.
 
 
 ### Functional Requirements
