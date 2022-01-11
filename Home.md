@@ -5,4 +5,4 @@ Generate a list of all ASCII codes, their values and binary representations for 
 Story details are [here](https://lodgeaccount.blob.core.windows.net/requirements/ASCIIApp.docx).
 
 ### Delivered Solution
-![image](https://user-images.githubusercontent.com/71594095/148991494-60041975-3c2a-483b-8939-2977f8f70e53.png)
+![image](https://user-images.githubusercontent.com/71594095/149020280-5f75f7a8-4769-4d87-a32d-8b3f64142cf9.png)
